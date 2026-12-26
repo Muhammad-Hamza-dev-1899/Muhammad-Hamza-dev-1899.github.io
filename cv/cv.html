@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Muhammad Hamza - CV</title>
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400; src: url(fonts/SchibstedGrotesk-Regular.ttf); }
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 700; src: url(fonts/SchibstedGrotesk-Bold.ttf); }
+@page { size: A4; margin: 9mm 14mm 8mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 9.1pt/1.34 "Schibsted Grotesk", "Liberation Sans", sans-serif; color: #14201c; max-width: 182mm; margin: auto; }
+a { color: #0b6b4f; text-decoration: none; }
+h1 { font-size: 23pt; line-height: 1.1; letter-spacing: -.02em; }
+.contact { margin-top: 4px; font-size: 8.7pt; white-space: nowrap; color: #43514b; }
+.summary { margin-top: 7px; }
+h2 { font-size: 11pt; color: #0b6b4f; border-bottom: 1px solid #c3cfca; padding-bottom: 2px; margin: 7px 0 4px; break-after: avoid; }
+.item { margin-bottom: 4px; break-inside: avoid; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h3 { font-size: 9.6pt; font-weight: 700; }
+h3 span { font-weight: 400; color: #43514b; font-size: 9pt; }
+.date { color: #43514b; white-space: nowrap; }
+ul { list-style: none; }
+li { margin-top: 1px; padding-left: 12px; position: relative; }
+li::before { content: "•"; position: absolute; left: 1px; }
+.line { margin-bottom: 2.5px; }
+</style>
+</head>
+<body>
+<h1>Muhammad Hamza</h1>
+<p class="contact">Islamabad, Pakistan | <a href="mailto:mhamza.bscs25seecs@seecs.edu.pk">mhamza.bscs25seecs@seecs.edu.pk</a> | <a href="https://muhammad-hamza-dev-1899.github.io/">muhammad-hamza-dev-1899.github.io</a><br><a href="https://github.com/Muhammad-Hamza-dev-1899">github.com/Muhammad-Hamza-dev-1899</a> | <a href="https://www.linkedin.com/in/muhammad-hamza-a1b65938b">linkedin.com/in/muhammad-hamza-a1b65938b</a></p>
+<p class="summary">Third-semester Computer Science student at NUST who builds machine learning systems and measures how well they work. Looking for a software engineering or machine learning internship.</p>
+
+<h2>Education</h2>
+<div class="item">
+<div class="row"><h3>BS Computer Science, <span>National University of Sciences and Technology (NUST), SEECS</span></h3><span class="date">Sep 2025 – Jun 2029 (expected)</span></div>
+<p>CGPA 3.37 / 4.00. Coursework: Data Structures and Algorithms, Artificial Intelligence, Computer Networks, Information Security, Database Systems, Object-Oriented Programming, Linear Algebra.</p>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+<div class="row"><h3><a href="https://github.com/Muhammad-Hamza-dev-1899/urdu-neural-compression">Urdu Neural Compression</a> <span>| Python, PyTorch, NumPy</span></h3><span class="date">Fall 2026</span></div>
+<ul>
+<li>Built a lossless text compressor: a 1.84M-parameter character Transformer, trained from scratch on 102M characters, drives a custom arithmetic coder.</li>
+<li>Reached 1.46 bits per character on 4.5 MB of held-out text, 38% smaller than xz -9e excluding model size. Every test file decompresses bit for bit.</li>
+<li>Cut the model to a quarter of its size with INT8 quantization, at a cost of 0.001 bits per character.</li>
+</ul>
+</div>
+<div class="item">
+<div class="row"><h3><a href="https://github.com/Muhammad-Hamza-dev-1899/swarmtrace">SwarmTrace</a> <span>| Python, MinHash LSH, Louvain clustering, Streamlit, Docker</span></h3><span class="date">Dec 2026</span></div>
+<ul>
+<li>Built a detector for coordinated bot networks that links accounts by timing, text, shared links and profile patterns, and explains each flag with numeric evidence.</li>
+<li>Averaged 0.975 F1 on five held-out synthetic datasets. Ships with 43 tests, CI and a <a href="https://muhammad-hamza-dev-1899.github.io/swarmtrace/">live report</a>.</li>
+</ul>
+</div>
+<div class="item">
+<div class="row"><h3><a href="https://github.com/Muhammad-Hamza-dev-1899/video-analytics-pipeline">Real-Time Video Analytics</a> <span>| Python, PyTorch, OpenCV, ONNX Runtime, TensorRT</span></h3><span class="date">Dec 2026</span></div>
+<ul>
+<li>Built a pipeline that tracks people and vehicles with pretrained YOLO11n and ByteTrack. Wrote the line-crossing, zone and dwell-time logic from scratch.</li>
+<li>Benchmarked five inference setups. TensorRT FP16 raised throughput from 164 to 324 FPS, with 5.8% fewer detections than PyTorch.</li>
+</ul>
+</div>
+<div class="item">
+<div class="row"><h3>SplatForge <span>| Python, PyTorch, Triton, WebGL2 (code not yet public)</span></h3><span class="date">Dec 2026</span></div>
+<ul>
+<li>Built a video-to-3D pipeline with its own structure-from-motion, Gaussian Splatting trainer and web viewer, without COLMAP or gsplat.</li>
+<li>Reached 35.9 dB PSNR on held-out views of a synthetic scene. A Triton rasterizer ran 11 to 47 times faster than the PyTorch version.</li>
+</ul>
+</div>
+<div class="item">
+<div class="row"><h3><a href="https://github.com/Muhammad-Hamza-dev-1899/clixky">Clixky</a> <span>| Java, Swing, SQLite, JDBC (group project)</span></h3><span class="date">Spring 2026</span></div>
+<ul><li>Designed the 15-table BCNF schema for a Reddit-style desktop app and connected the database to the Java interface.</li></ul>
+</div>
+<div class="item">
+<div class="row"><h3>NUST Navigator <span>| Java 17, JavaFX (solo project)</span></h3><span class="date">Spring 2026</span></div>
+<ul><li>Built an offline campus route finder with 26 classes, using Dijkstra and A* on a weighted graph.</li></ul>
+</div>
+
+<h2>Hackathons</h2>
+<div class="item">
+<div class="row"><h3>Hacktoberfest NUST × NSTP: <a href="https://impactforge-muhammad.vercel.app/">ImpactForge</a> <span>| TypeScript, Next.js, Claude API</span></h3><span class="date">Oct 2026</span></div>
+<ul><li>Built a prototype that turns a one-line idea into a charity campaign page and shows donors where money would go. Payments are simulated.</li></ul>
+</div>
+<div class="item">
+<div class="row"><h3>GDG on Campus DataDive ’26 <span>| Python, cost-sensitive classification</span></h3><span class="date">2026</span></div>
+<ul><li>Trained a truck-failure classifier on data with 1.67% positives. It caught 357 of 375 failures in the test set (95.2% recall, 29.6% precision).</li></ul>
+</div>
+
+<h2>Skills</h2>
+<p class="line"><b>Languages:</b> Python, Java, C++, SQL, TypeScript</p>
+<p class="line"><b>Machine learning:</b> PyTorch, NumPy, Pandas, scikit-learn, OpenCV, ONNX Runtime, TensorRT</p>
+<p class="line"><b>Software:</b> Git, Linux, Docker, GitHub Actions, SQLite, MySQL, JavaFX, Next.js</p>
+
+<h2>Courses and activities</h2>
+<p class="line"><b>Courses:</b> Supervised Machine Learning, DeepLearning.AI and Stanford (Jul 2026), part of the Machine Learning Specialization (in progress); CS50, Harvard; Python for Data Science, freeCodeCamp; Intro to Machine Learning and Data Visualization, Kaggle</p>
+<p class="line"><b>Activities:</b> Logistics Executive, ACM NUST Student Chapter (2026 – present); Marketing Executive, NUST Society of Artificial Intelligence (2025 – 2026)</p>
+<p class="line"><b>Spoken languages:</b> English (fluent), Urdu (native), Punjabi (native)</p>
+</body>
+</html>

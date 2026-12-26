@@ -10,7 +10,7 @@ It shows my main projects, background, CV and contact details. It is plain HTML 
 index.html   The whole page
 style.css    Styling, including the mobile layout
 assets/      Project pictures, demo video and social preview image
-cv/          My CV as a PDF
+cv/          My CV as a PDF, and the page it is made from
 ```
 
 ## View it on your computer
